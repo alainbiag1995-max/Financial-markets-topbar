@@ -1,0 +1,14 @@
+﻿l_english:
+
+ upc_topbar_mod_source: "Financial markets mod"
+ upc_topbar_mod_source_tooltip: "This element is part of the Financial markets mod."
+
+
+ com_topbar_element_tolomundus_stock_up: "Stock market has gone up"
+ com_topbar_element_tolomundus_stock_up_icon: "@Stock_market_up_arrow!"
+ com_topbar_element_tolomundus_stock_up_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value').GetValue|v]"
+ com_topbar_element_tolomundus_stock_up_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_up_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_up_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ 

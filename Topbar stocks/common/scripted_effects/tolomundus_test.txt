@@ -1,0 +1,7 @@
+﻿tolomundus_test = {
+
+set_variable = {
+	name = Stock_market_variation_value
+	value = 1.2
+}
+}

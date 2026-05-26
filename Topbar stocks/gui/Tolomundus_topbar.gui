@@ -1,0 +1,9 @@
+texticon = {
+  icon = Stock_market_up_arrow
+  iconsize = {
+    offset = { 0 32 }
+    texture = "gfx/interface/icons/topbar/Stock_market_up_arrow.dds"
+    fontsize = 85
+  }
+}
+

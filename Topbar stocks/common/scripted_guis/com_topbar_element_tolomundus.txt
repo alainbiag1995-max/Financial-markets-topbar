@@ -1,0 +1,22 @@
+﻿
+
+com_topbar_element_tolomundus_stock_up = {
+	scope = country
+
+	is_shown = {
+
+		always = yes 
+		
+	}
+}
+
+
+#com_topbar_element_tolomundus_stock_down = {
+#	scope = country
+
+#	is_shown = {
+
+#		var:Stock_market_variation_value < 0
+		
+#	}
+#}
