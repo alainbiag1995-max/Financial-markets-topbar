@@ -1,7 +1,42 @@
 ﻿tolomundus_test = {
 
+c:FRA = {
 set_variable = {
 	name = Stock_market_variation_value
-	value = 1.2
+	value = -1.2
 }
 }
+
+
+c:FRA = {
+set_variable = {
+	name = Stock_market_in_points
+	value = 4925
+}
+}
+
+c:FRA = {
+set_variable = {
+	name = Investor_confidence
+	value = 102
+}
+}
+
+c:FRA = {
+set_variable = {
+	name = Vix
+	value = 25.78
+}
+}
+
+
+c:FRA = {
+set_variable = {
+	name = Stock_market_variation_value_weekly
+	value = 16
+}
+}
+
+
+}
+

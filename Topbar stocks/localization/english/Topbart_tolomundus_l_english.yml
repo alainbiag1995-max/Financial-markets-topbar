@@ -1,14 +1,87 @@
 ﻿l_english:
 
- upc_topbar_mod_source: "Financial markets mod"
- upc_topbar_mod_source_tooltip: "This element is part of the Financial markets mod."
+ Financial_market_mod_source: "Financial markets mod"
+ Financial_market_mod_source_tooltip: "This element is part of the Financial markets mod."
 
+ gui_sidebar_finance_button: "gui_sidebar_finance_button"
+ gui_sidebar_finance_button_desc: "Financial markets"
+ gui_sidebar_finance_button_tooltip: "When clicking this button nothing happens for now"
+ 
 
- com_topbar_element_tolomundus_stock_up: "Stock market has gone up"
+ com_topbar_element_tolomundus_stock_up: "com_topbar_element_tolomundus_stock_up"
  com_topbar_element_tolomundus_stock_up_icon: "@Stock_market_up_arrow!"
- com_topbar_element_tolomundus_stock_up_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value').GetValue|v]"
+ com_topbar_element_tolomundus_stock_up_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value').GetValue|v1#G#!]#G % #! "
  com_topbar_element_tolomundus_stock_up_tooltip: "Placeholder Tolomdundus"
  com_topbar_element_tolomundus_stock_up_source: "$Financial_market_mod_source$"
  com_topbar_element_tolomundus_stock_up_source_tooltip: "$Financial_market_mod_source_tooltip$"
 
+ com_topbar_element_tolomundus_stock_down: "com_topbar_element_tolomundus_stock_down"
+ com_topbar_element_tolomundus_stock_down_icon: "@Stock_market_down_arrow!"
+ com_topbar_element_tolomundus_stock_down_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value').GetValue|v1#R#!]#R % #!"
+ com_topbar_element_tolomundus_stock_down_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_down_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_down_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_stock_market_in_point: "com_topbar_element_tolomundus_stock_market_in_point"
+ com_topbar_element_tolomundus_stock_market_in_point_icon: "@Stock_market_in_point_topbar!"
+ com_topbar_element_tolomundus_stock_market_in_point_value: "[GetPlayer.MakeScope.Var('Stock_market_in_points').GetValue|v0] #B pts #! "
+ com_topbar_element_tolomundus_stock_market_in_point_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_in_point_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_in_point_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_investor_confidence: "com_topbar_element_tolomundus_investor_confidence"
+ com_topbar_element_tolomundus_investor_confidence_icon: "@Investor_confidence_topbar!"
+ com_topbar_element_tolomundus_investor_confidence_value: "[GetPlayer.MakeScope.Var('Investor_confidence').GetValue|v1]"
+ com_topbar_element_tolomundus_investor_confidence_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_investor_confidence_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_investor_confidence_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_low_volatility: "com_topbar_element_tolomundus_low_volatility"
+ com_topbar_element_tolomundus_low_volatility_icon: "@Stock_market_low_volatility!"
+ com_topbar_element_tolomundus_low_volatility_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value_weekly').GetValue|v1]#B % #!"
+ com_topbar_element_tolomundus_low_volatility_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_low_volatility_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_low_volatility_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_stock_market_rally: "com_topbar_element_tolomundus_stock_market_rally"
+ com_topbar_element_tolomundus_stock_market_rally_icon: "@Stock_market_rally!"
+ com_topbar_element_tolomundus_stock_market_rally_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value_weekly').GetValue|v1]#B % #!"
+ com_topbar_element_tolomundus_stock_market_rally_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_rally_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_rally_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_stock_market_bull: "com_topbar_element_tolomundus_stock_market_bull"
+ com_topbar_element_tolomundus_stock_market_bull_icon: "@Stock_market_bull!"
+ com_topbar_element_tolomundus_stock_market_bull_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value_weekly').GetValue|v1#G#!]#G % #!"
+ com_topbar_element_tolomundus_stock_market_bull_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_bull_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_bull_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_stock_market_correction: "com_topbar_element_tolomundus_stock_market_correction"
+ com_topbar_element_tolomundus_stock_market_correction_icon: "@Stock_market_correction!"
+ com_topbar_element_tolomundus_stock_market_correction_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value_weekly').GetValue|v1]#B % #!"
+ com_topbar_element_tolomundus_stock_market_correction_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_correction_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_correction_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+ com_topbar_element_tolomundus_stock_market_bear: "com_topbar_element_tolomundus_stock_market_bear"
+ com_topbar_element_tolomundus_stock_market_bear_icon: "@Stock_market_bear!"
+ com_topbar_element_tolomundus_stock_market_bear_value: "[GetPlayer.MakeScope.Var('Stock_market_variation_value_weekly').GetValue|v1#R#!]#R % #!"
+ com_topbar_element_tolomundus_stock_market_bear_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_bear_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_bear_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+
+ com_topbar_element_tolomundus_stock_market_vix: "com_topbar_element_tolomundus_stock_market_vix"
+ com_topbar_element_tolomundus_stock_market_vix_icon: "@Stock_market_vix!"
+ com_topbar_element_tolomundus_stock_market_vix_value: "[GetPlayer.MakeScope.Var('Vix').GetValue|v1]"
+ com_topbar_element_tolomundus_stock_market_vix_tooltip: "Placeholder Tolomdundus"
+ com_topbar_element_tolomundus_stock_market_vix_source: "$Financial_market_mod_source$"
+ com_topbar_element_tolomundus_stock_market_vix_source_tooltip: "$Financial_market_mod_source_tooltip$"
+
+
+
+
+
+ 
  
