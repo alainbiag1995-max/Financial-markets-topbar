@@ -1,6 +1,6 @@
 ﻿﻿gui_sidebar_finance_button = {
     # This is the icon used for the example button
-    icon = "gfx/interface/main_hud/sidebar.dds"
+    icon = "gfx/interface/sidebar_finance/sidebar_finance.dds"
 
     # Never allow button ideologies to be shown
     show_in_list = no
